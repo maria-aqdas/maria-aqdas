@@ -96,6 +96,10 @@
 
 ⭐️ *If you like my journey, feel free to star my repositories!*
 
+<!-- Rotating Motivation Quotes -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=4000&pause=3000&color=36BCF7&center=true&vCenter=true&width=750&height=60&lines=Small+steps+every+day+lead+to+big+results.;Data+has+a+story.+Keep+learning+to+read+it.;Progress%2C+not+perfection.;Every+expert+was+once+a+beginner.;Debug+your+doubts+the+way+you+debug+your+code.;Consistency+beats+talent+when+talent+is+lazy.;Dream+big%2C+start+small%2C+keep+going.;Your+only+limit+is+the+one+you+set.;Learn+something+new+every+single+day.;Believe+in+yourself%2C+you+are+closer+than+you+think." alt="Motivational Quotes" />
+</p>
 <!-- Animated Wave Footer -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="Waving footer" />
