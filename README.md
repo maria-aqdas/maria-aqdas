@@ -109,11 +109,13 @@
 
 ---
 
-## 🏅 GitHub Trophies
+## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=maria-aqdas&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+  <img src="https://raw.githubusercontent.com/maria-aqdas/maria-aqdas/output/github-snake-dark.svg" alt="Contribution snake animation" />
 </p>
+
+---
 
 ---
 
