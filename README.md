@@ -93,3 +93,8 @@
 - 📬 Open to internships, collaborations, and learning opportunities!
 
 ⭐️ *If you like my journey, feel free to star my repositories!*
+
+<!-- Animated Wave Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="Waving footer" />
+</p>
