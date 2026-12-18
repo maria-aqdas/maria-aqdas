@@ -1,6 +1,6 @@
 <!-- Top Header -->
 <h1 align="center">Hi 👋, I'm Maria Aqdas</h1>
-<h3 align="center">Data Scientist • Kaggle Expert • GenAI Trainer</h3>
+<h3 align="center">Data Scientist • Kaggle Expert • GenAI Trainer</h3>        
 
 <!-- Working Typing Dynamic Headline -->           
 <p align="center">
