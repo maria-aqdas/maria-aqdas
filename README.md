@@ -13,7 +13,12 @@
   <img src="https://komarev.com/ghpvc/?username=maria-aqdas&label=Profile%20Visitors&color=0e75b6&style=flat-square" alt="Profile Visitors" />
   <img src="https://img.shields.io/github/followers/maria-aqdas?label=Followers&style=flat-square&color=0e75b6" alt="GitHub Followers" />
 </p>
-
+<!-- Social Badges -->
+<p align="center">
+  <a href="https://www.kaggle.com/YOUR_KAGGLE_USERNAME"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://www.linkedin.com/in/maria-aqdas-58171a347/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://devpost.com/YOUR_DEVPOST_USERNAME"><img src="https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost" /></a>
+</p>
 <!-- Coder Animation -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/mirzayasirabdullahbaig07/mirzayasirabdullahbaig07/main/assets/coding.gif" width="460px" alt="Developer Coding" />
