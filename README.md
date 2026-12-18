@@ -37,6 +37,25 @@
 
 ---
 
+## 🏆 Achievements
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/Devpost-Winner-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost Winner" /><br/>
+      <b>OBSCURA: Satellite AI Research Challenge</b><br/>
+      Won among 209 participants
+    </td>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/Kaggle-5th%20of%2088%20Teams-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle 5th place" /><br/>
+      <b>OBSCURA (Kaggle Community Competition)</b><br/>
+      Top 6% on the leaderboard
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Technical Skills 🛠️
 
 - **Languages** — Python, C++, x86 Assembly Language, SQL
