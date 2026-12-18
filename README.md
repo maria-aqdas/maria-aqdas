@@ -92,6 +92,14 @@
 
 ---
 
+## 🏅 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=maria-aqdas&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+</p>
+
+---
+
 ## 📈 GitHub Report
 
 <p align="center">
