@@ -1,5 +1,5 @@
 <!-- Animated Wave Header -->
-<p align="center">
+<p align="center">              
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Maria%20Aqdas&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Scientist%20%E2%80%A2%20Kaggle%20Expert%20%E2%80%A2%20GenAI%20Trainer&descAlignY=55&descSize=18" width="100%" alt="Waving header" />
 </p>       
                          
